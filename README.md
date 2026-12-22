@@ -1,15 +1,16 @@
 ## Hi, I'm Anna
 
-Frontend-leaning full-stack engineer in Dubai. I've spent 4+ years shipping production interfaces with React, Next.js and TypeScript, and I like owning a feature from the idea to production. I'm looking for product engineer roles.
+Frontend-leaning full-stack engineer in Dubai. I've spent 4+ years shipping production web products with React, Next.js and TypeScript, and I like owning a feature from the first idea to production.
 
 ### What I've built
 
-- **[Interval Walking Timer](https://interval-walking-timer.vercel.app)**: a phone-first timer for Japanese interval walking, with audio cues, a wake lock and an installable PWA. TypeScript, covered by tests. [Code](https://github.com/Bluechai03/interval-walking-timer)
+- **[Strut](https://strutwalk.vercel.app)**: an installable interval walking timer with audio cues, push reminders and shared walks. Built with Next.js, TypeScript and Supabase, with row-level security tested against Postgres in CI. [Case study](https://annamontero.dev/work/interval-walking-timer) · [Code](https://github.com/Bluechai03/interval-walking-timer)
+  - A bug I enjoyed fixing: [iPhone reminders that kept replacing each other](https://github.com/Bluechai03/interval-walking-timer/pull/59)
 - **[Portfolio 2026](https://annamontero.dev)**: my site, built on its own small design system. [Code](https://github.com/Bluechai03/portfolio-2026)
 
 ### Now
 
-Writing up the timer case study.
+Improving Strut's monitoring, security and dependency updates.
 
 ### Find me
 
